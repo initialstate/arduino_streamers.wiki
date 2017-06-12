@@ -6,3 +6,11 @@
 <p align="center">
 Picture from Sparkfun.com
 </p>
+
+[Arduinos](https://www.arduino.cc/) have been a Maker favorite for years. They're powerful, small, and always open source. With the advent of tiny, cheap WiFi chips like the [ESP8266](https://en.wikipedia.org/wiki/ESP8266), many Arduinos and third-party boards are now also network connected!
+
+The best part about a network connection? You can stream to Initial State!
+
+Because streaming can vary a little from board to board, I'm going to go over the basics and provide examples of streaming from a few boards that should encompass the majority of Arduinos you're going to work with.
+
+[Streaming Basics >>](Streaming-Basics)
