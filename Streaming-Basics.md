@@ -1,0 +1,1 @@
+Initial State provides an [events API](http://docs.initialstateeventsapi.apiary.io/#) that allows sending buffered stream event data to Initial State.
