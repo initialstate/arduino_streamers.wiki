@@ -8,4 +8,4 @@ The basics of sending data to this API are:
 
 I'll start off our examples by constructing a cURL command inside of an Arduino sketch to be run on the Yun.
 
-[<< Introduction](Home)- [Arduino Yun >>](Arduino-Yun)
+[<< Introduction](Home) - [Arduino Yun >>](Arduino-Yun)
