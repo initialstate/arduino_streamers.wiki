@@ -131,7 +131,7 @@ void postData()
   Serial.flush();
 }
 ```
-The most important part here is how we are stringing together our events. Each event much be enclosed in brackets and separated by commas, like so:
+The most important part here is how we are stringing together our events. Each event must be enclosed in brackets and separated by commas, like so:
 ```c
 curl --include \
      --request POST \
