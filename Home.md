@@ -13,4 +13,6 @@ The best part about a network connection? You can stream to [Initial State](http
 
 Because streaming can vary a little from board to board, I'm going to go over the basics and provide examples of streaming from a few boards that should encompass the majority of Arduinos you're going to work with.
 
+And just remember, **if you're having trouble with any of these examples on your specific board, look in your board's library for a ThingSpeak example sketch - and change it to go to Initial State!**.
+
 [Streaming Basics >>](Streaming-Basics)
